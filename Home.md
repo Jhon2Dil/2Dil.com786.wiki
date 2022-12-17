@@ -1,0 +1,2 @@
+Welcome to the 2Dil.com786 wiki!
+http://share.payoneer.com/nav/c2Pz0j5Hy8XfiWkagfnuWsoRtviFWp6XSHMLGu0vPv7kkooFNZCe6oevPCNoLGLc8d6Faw3C3rfu656HEIlurw2
